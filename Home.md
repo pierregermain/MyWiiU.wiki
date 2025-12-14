@@ -32,6 +32,10 @@ Generar carpetas:
 java -jar JWUDTool.jar -in game.wud -out extracted -extract all
 ```
 
-# TODO FTP
-
-# TODO INSTALL
+# Meter al SD
+```
+Copia la carpeta completa extracted/<super-hash>/ a tu SD/USB
+  2. Ruta final debe ser: sd:/install/<super-hash>/ (o usb:/install/0005000010101A00/)
+  3. Ejecuta WUP Installer GX2 desde el Homebrew Launcher
+  4. Selecciona el juego e instala
+```
