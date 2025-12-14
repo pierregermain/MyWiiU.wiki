@@ -44,6 +44,20 @@ Copia la carpeta completa extracted/<super-hash>/ a tu SD/USB
   4. Selecciona el juego e instala
 ```
 
-## Opcion B) Para jugar desde la SD sin instalar
+## Opcion B) Para ejecutarlo desde la SD sin instalar
 
+```
+java -jar JWUDTool.jar -in game.wux -out extracted -decrypt
+```
+
+Ahora 
+```
+Copia las supbarpetas del extracted asi:
+```
+  # Estructura final en SD:
+  SD:/wiiu/loads/title-game/
+    ├── code/     (del juego base, luego sobrescrito con el update)
+    ├── content/  (del juego base)
+    └── meta/     (del juego base, luego sobrescrito con el update)
+```
 
