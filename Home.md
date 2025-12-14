@@ -50,9 +50,7 @@ Copia la carpeta completa extracted/<super-hash>/ a tu SD/USB
 java -jar JWUDTool.jar -in game.wux -out extracted -decrypt
 ```
 
-Ahora 
-```
-Copia las supbarpetas del extracted asi:
+Ahora Copia las supbarpetas del extracted asi:
 ```
   # Estructura final en SD:
   SD:/wiiu/loads/title-game/
