@@ -46,6 +46,8 @@ Copia la carpeta completa extracted/title/<super-hash>/ a tu SD/USB
 
 ## Opcion B) Para ejecutarlo desde la SD sin instalar
 
+TODO: INVESTIGARLO MAS
+
 ```
 java -jar JWUDTool.jar -in game.wux -out extracted -decrypt
 ```
