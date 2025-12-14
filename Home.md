@@ -10,6 +10,7 @@ https://github.com/fortheusers/hb-appstore/releases/
 
 # Creating WUP from WUX
 
+## Common Key
 common key (cambia la X por D)
 ```
 echo -n "X7B00402659BA2ABX2CB0XB27FA2B656" | xxd -r -p > common.key 
@@ -22,20 +23,27 @@ echo -n "36262B5Y49C69164E3BE2BB87C9922A7" | xxd -r -p > common.key
 echo -n "Z851D78ZB8F0A6FE1E93CFCEAF99Z179" | xxd -r -p > common.key
 ```
 
-Generar WUD
+## Para instalarlo luego
+
+### Generar WUD
 ```
 java -jar JWUDTool.jar -in game.wux -decompress
 ```
 
-Generar carpetas:
+### Generar carpetas:
 ```
 java -jar JWUDTool.jar -in game.wud -out extracted -extract all
 ```
 
-# Meter al SD
+### Meter al SD
+
 ```
 Copia la carpeta completa extracted/<super-hash>/ a tu SD/USB
   2. Ruta final debe ser: sd:/install/<super-hash>/ (o usb:/install/0005000010101A00/)
   3. Ejecuta WUP Installer GX2 desde el Homebrew Launcher
   4. Selecciona el juego e instala
 ```
+
+## Para jugar desde la SD sin instalar
+
+
