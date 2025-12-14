@@ -23,7 +23,7 @@ echo -n "36262B5Y49C69164E3BE2BB87C9922A7" | xxd -r -p > common.key
 echo -n "Z851D78ZB8F0A6FE1E93CFCEAF99Z179" | xxd -r -p > common.key
 ```
 
-## Para instalarlo luego
+## Opcion A) Para instalarlo en la Wii internal memory (O USB)
 
 ### Generar WUD
 ```
@@ -44,6 +44,6 @@ Copia la carpeta completa extracted/<super-hash>/ a tu SD/USB
   4. Selecciona el juego e instala
 ```
 
-## Para jugar desde la SD sin instalar
+## Opcion B) Para jugar desde la SD sin instalar
 
 
