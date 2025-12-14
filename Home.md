@@ -59,3 +59,4 @@ Ahora Copia las supbarpetas del extracted asi:
     └── meta/     (del juego base, luego sobrescrito con el update)
 ```
 
+--> loadiine_gx2
