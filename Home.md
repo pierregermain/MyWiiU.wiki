@@ -67,10 +67,9 @@ Ahora Copia las supbarpetas del extracted asi:
 
 # Ejecutar programas de Wii
 
-1. Pillar el iso o lo que sea
+1. Pillar el wbfs
 2. Con https://github.com/piratesephiroth/TeconmoonWiiVCInjector en windows convertir
-
--> Para common key ya sabes
+-> Para common key usa el que ya tienes
 -> El otro key es Rythm Heaven Fever USA 04eaXef7657422e61606fa7fX7dXd73d (Cambia X por c)
 
 3. Ejecutar / crear en enlace par pa wii u
