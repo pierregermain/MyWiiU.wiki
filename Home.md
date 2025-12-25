@@ -73,6 +73,11 @@ Ahora Copia las supbarpetas del extracted asi:
 -> El otro key es Rythm Heaven Fever USA 04eaXef7657422e61606fa7fX7dXd73d (Cambia X por c)
 3. Meter al SD en `/install/` la carpeta generada
 -> Tener signature patches enabled ??? [o;;; rebboot app]]]
+
+_>If you tried the [module Sigpatches](https://github.com/marco-calautti/SigpatchesModuleWiiU/releases) (should be inside the modules folder), try the [plugin Sigpatches](https://github.com/V10lator/SigPlugin/releases) (should be inside the plugins folder) and vice versa.
+
+
+
 4. Ejecutar WUP Installer GX2
 5. Disfrutar
 
