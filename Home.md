@@ -84,6 +84,13 @@ I just tested NUSspli downloads just fine in Aroma (almost a bit scary, that it'
 Edit: Oops, sorry, didn't see that V10lator already answered that.
 ```
 
+```
+En la SD debe existir algo como:
+
+SD:/wiiu/environments/aroma/plugins/
+ └── sigpatches.rpx
+```
+
 
 4. Ejecutar WUP Installer GX2
 5. Disfrutar
