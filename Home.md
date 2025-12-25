@@ -72,7 +72,7 @@ Ahora Copia las supbarpetas del extracted asi:
 -> Para common key usa el que ya tienes
 -> El otro key es Rythm Heaven Fever USA 04eaXef7657422e61606fa7fX7dXd73d (Cambia X por c)
 3. Meter al SD en `/install/` la carpeta generada
--> Tener signature patches enabled ??? 
+-> Tener signature patches enabled ??? [o;;; rebboot app]]]
 4. Ejecutar WUP Installer GX2
 5. Disfrutar
 
