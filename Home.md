@@ -69,6 +69,10 @@ Ahora Copia las supbarpetas del extracted asi:
 
 1. Pillar el iso o lo que sea
 2. Con https://github.com/piratesephiroth/TeconmoonWiiVCInjector en windows convertir
+
+-> Para common key ya sabes
+-> El otro key es Rythm Heaven Fever USA 04eaXef7657422e61606fa7fX7dXd73d (Cambia X por c)
+
 3. Ejecutar / crear en enlace par pa wii u
 
 
