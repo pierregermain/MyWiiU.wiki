@@ -76,6 +76,13 @@ Ahora Copia las supbarpetas del extracted asi:
 
 _>If you tried the [module Sigpatches](https://github.com/marco-calautti/SigpatchesModuleWiiU/releases) (should be inside the modules folder), try the [plugin Sigpatches](https://github.com/V10lator/SigPlugin/releases) (should be inside the plugins folder) and vice versa.
 
+```
+Did you remember, to put the sig-patches into SD://wiiu/environments/aroma/modules/setup, too? Because I forgot to do so in Tiramisu (you need to put them in bot .../aroma/... and .../tiramisu/... if you want to use them in both cwfs).
+
+I just tested NUSspli downloads just fine in Aroma (almost a bit scary, that it's _that_ easy).
+
+Edit: Oops, sorry, didn't see that V10lator already answered that.
+```
 
 
 4. Ejecutar WUP Installer GX2
