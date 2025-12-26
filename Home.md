@@ -70,14 +70,14 @@ Ahora Copia las supbarpetas del extracted asi:
 # Ejecutar programas de Wii
 
 0. En la SD de la WII U:
--> En `SD:/wiiu/environments/aroma/modules/setup/` meter https://github.com/marco-calautti/SigpatchesModuleWiiU/releases
--> Opcional: Bajarse la App Reboot del App Store.
+ - -> En `SD:/wiiu/environments/aroma/modules/setup/` meter https://github.com/marco-calautti/SigpatchesModuleWiiU/releases
+ - -> Opcional: Bajarse la App Reboot del App Store.
 1. Copiar a windows el wbfs
 2. Con https://github.com/piratesephiroth/TeconmoonWiiVCInjector en windows convertir el wbfs a algo que entienda la Wii U
--> Para common key usa el que ya tienes
--> El otro key es Rythm Heaven Fever USA 04eaXef7657422e61606fa7fX7dXd73d (Cambia X por c)
+- -> Para common key usa el que ya tienes
+- -> El otro key es Rythm Heaven Fever USA 04eaXef7657422e61606fa7fX7dXd73d (Cambia X por c)
 3. Meter al SD en `/install/` la carpeta generada en el paso anterior
--> Tener signature patches enabled (es el paso 0)
+- -> Tener signature patches enabled (es el paso 0)
 
 ``` Si el paso 0 no te ha ayudado ... ttry the [plugin Sigpatches](https://github.com/V10lator/SigPlugin/releases) (should be inside the plugins folder).
 ```
