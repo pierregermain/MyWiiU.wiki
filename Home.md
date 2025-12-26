@@ -69,35 +69,23 @@ Ahora Copia las supbarpetas del extracted asi:
 
 # Ejecutar programas de Wii
 
-1. Pillar el wbfs
-2. Con https://github.com/piratesephiroth/TeconmoonWiiVCInjector en windows convertir
+0. En la SD de la WII U:
+-> En `SD:/wiiu/environments/aroma/modules/setup/` meter https://github.com/marco-calautti/SigpatchesModuleWiiU/releases
+-> Opcional: Bajarse la App Reboot del App Store.
+1. Copiar a windows el wbfs
+2. Con https://github.com/piratesephiroth/TeconmoonWiiVCInjector en windows convertir el wbfs a algo que entienda la Wii U
 -> Para common key usa el que ya tienes
 -> El otro key es Rythm Heaven Fever USA 04eaXef7657422e61606fa7fX7dXd73d (Cambia X por c)
-3. Meter al SD en `/install/` la carpeta generada
--> Tener signature patches enabled ??? [o;;; rebboot app]]]
+3. Meter al SD en `/install/` la carpeta generada en el paso anterior
+-> Tener signature patches enabled (es el paso 0)
 
-_>If you tried the [module Sigpatches](https://github.com/marco-calautti/SigpatchesModuleWiiU/releases) (should be inside the modules folder), try the [plugin Sigpatches](https://github.com/V10lator/SigPlugin/releases) (should be inside the plugins folder) and vice versa.
-
+``` Si el paso 0 no te ha ayudado ... ttry the [plugin Sigpatches](https://github.com/V10lator/SigPlugin/releases) (should be inside the plugins folder).
 ```
-Did you remember, to put the sig-patches into SD://wiiu/environments/aroma/modules/setup, too? Because I forgot to do so in Tiramisu (you need to put them in bot .../aroma/... and .../tiramisu/... if you want to use them in both cwfs).
-
-I just tested NUSspli downloads just fine in Aroma (almost a bit scary, that it's _that_ easy).
-
-Edit: Oops, sorry, didn't see that V10lator already answered that.
-```
-
-```
-En la SD debe existir algo como:
-
-SD:/wiiu/environments/aroma/plugins/
- └── sigpatches.rpx
-```
-
-
 4. Ejecutar WUP Installer GX2
-5. Disfrutar
 
-3. Ejecutar / crear en enlace par pa wii u
+5. ??? Disfrutar
+
+3. ??? Ejecutar / crear en enlace par pa wii u
 
 
 ```
