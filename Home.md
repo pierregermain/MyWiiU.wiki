@@ -2,6 +2,8 @@ Welcome to the MyWiiU wiki!
 
 # Install Aroma
 
+https://wiiu.hacks.guide/
+
 # Install Homebrew Appstore
 
 https://github.com/fortheusers/hb-appstore/releases/
