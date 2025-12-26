@@ -83,11 +83,4 @@ Ahora Copia las supbarpetas del extracted asi:
 ```
 4. Ejecutar WUP Installer GX2
 
-5. ??? Disfrutar
-
-3. ??? Ejecutar / crear en enlace par pa wii u
-
-
-```
-[Inject the wbfs into the Wii U Menu](https://gbatemp.net/threads/release-wiivc-injector-script-gc-wii-homebrew-support.483577/). This causes the wbfs file to become an icon on the Wii U Menu; this makes the file size slightly larger. It will behave like a Wii U game; it can only be stored on the Wii U's internal memory or an external drive that has been formatted by the Wii U, thus, it can only be read by the Wii U. [Your Wii U needs to be modded.](https://wiiu.hacks.guide/)
-```
+5. Disfrutar
