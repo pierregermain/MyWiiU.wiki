@@ -80,7 +80,9 @@ Ahora Copia las supbarpetas del extracted asi:
 - -> Tener signature patches enabled (es el paso 0)
 
 ``` 
-Si el paso 0 no te ha ayudado ... ttry the [plugin Sigpatches](https://github.com/V10lator/SigPlugin/releases) (should be inside the plugins folder).
+Si el paso 0 no te ha ayudado ... 
+try the [plugin Sigpatches](https://github.com/V10lator/SigPlugin/releases) 
+(should be inside the plugins folder).
 ```
 4. Ejecutar WUP Installer GX2
 
