@@ -25,14 +25,20 @@ echo -n "36262B5Y49C69164E3BE2BB87C9922A7" | xxd -r -p > common.key
 echo -n "Z851D78ZB8F0A6FE1E93CFCEAF99Z179" | xxd -r -p > common.key
 ```
 
-## Opcion A) Para instalarlo en la Wii internal memory (O USB)
+## Instalarlo en la Wii U Internal memory (O USB) desde SD
 
 ### Generar WUD
+
+En tu PC:
+
 ```
 java -jar JWUDTool.jar -in game.wux -decompress
 ```
 
 ### Generar carpetas:
+
+En tu PC:
+
 ```
 java -jar JWUDTool.jar -in game.wud -out extracted -extract all
 ```
@@ -45,27 +51,6 @@ Copia la carpeta completa extracted/title/<super-hash>/ a tu SD/USB
   3. Ejecuta WUP Installer GX2 desde el Homebrew Launcher
   4. Selecciona el juego e instala
 ```
-
-## Opcion B) Para ejecutarlo desde la SD sin instalar
-
-**TODO: INVESTIGARLO MAS**
-
-```
-java -jar JWUDTool.jar -in game.wux -out extracted -decrypt
-```
-
-Ahora Copia las supbarpetas del extracted asi:
-```
-  # Estructura final en SD:
-  SD:/wiiu/loads/title-game/
-    ├── code/     (del juego base, luego sobrescrito con el update)
-    ├── content/  (del juego base)
-    └── meta/     (del juego base, luego sobrescrito con el update)
-```
-
---> loadiine_gx2
-
----
 
 # Ejecutar programas de Wii
 
