@@ -29,6 +29,8 @@ echo -n "Z851D78ZB8F0A6FE1E93CFCEAF99Z179" | xxd -r -p > common.key
 
 ### Generar WUD
 
+Generate `game.key`
+
 En tu PC:
 
 ```
@@ -37,7 +39,6 @@ java -jar JWUDTool.jar -in game.wux -decompress
 
 ### Generar carpetas:
 
-Generate `game.key`
 
 En tu PC:
 
