@@ -50,7 +50,7 @@ java -jar JWUDTool.jar -in game.wud -out extracted -extract all
 
 ```
 Copia la carpeta completa extracted/title/<super-hash>/ a tu SD/USB
-  2. Ruta final debe ser: sd:/install/<super-hash>/ (o usb:/install/0005000010101A00/)
+  2. Ruta final debe ser: sd:/install/<super-hash>/ (o usb:/install/0005000010101A00/)(lego undercover)
   3. Ejecuta WUP Installer GX2 desde el Homebrew Launcher
   4. Selecciona el juego e instala
 ```
