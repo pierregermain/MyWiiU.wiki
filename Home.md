@@ -37,7 +37,7 @@ java -jar JWUDTool.jar -in game.wux -decompress
 
 ### Generar carpetas:
 
-Get `game.key`
+Generate `game.key`
 
 En tu PC:
 
