@@ -29,7 +29,7 @@ echo -n "Z851D78ZB8F0A6FE1E93CFCEAF99Z179" | xxd -r -p > common.key
 
 ### Generar WUD
 
-Get 16bytes `game.key`
+Get 16 bytes (not 32 bytes) `game.key`
 
 En tu PC:
 
