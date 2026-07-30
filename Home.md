@@ -13,16 +13,18 @@ https://github.com/fortheusers/hb-appstore/releases/
 # Creating WUP from WUX
 
 ## Common Key
-common key (cambia la X por D)
+
+
+USA common key (cambia la primera X por D)
 ```
-echo -n "X7B00402659BA2ABX2CB0XB27FA2B656" | xxd -r -p > common.key 
+echo -n "X7B00402659BA2ABD2CB0DB27FA2B656" | xxd -r -p > common.key 
 ```
 
-Otras (Cambia Y por F) (Cambia Z por A)
+Otros paises (Cambia primera X por 3) (Cambia primera Z por A)
 
 ```
-echo -n "36262B5Y49C69164E3BE2BB87C9922A7" | xxd -r -p > common.key
-echo -n "Z851D78ZB8F0A6FE1E93CFCEAF99Z179" | xxd -r -p > common.key
+echo -n "X6262B5F49C69164E3BE2BB87C9922A7" | xxd -r -p > common.key
+echo -n "Z851D78AB8F0A6FE1E93CFCEAF99Z179" | xxd -r -p > common.key
 ```
 
 ## Instalarlo en la Wii U Internal memory (O USB) desde SD
