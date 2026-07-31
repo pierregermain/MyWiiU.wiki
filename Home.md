@@ -10,7 +10,7 @@ https://github.com/fortheusers/hb-appstore/releases/
 
 --> Install WUP Installer
 
-# Creating WUP from WUX
+# 1. Creating WUP from WUX
 
 ## Common Key
 
@@ -57,7 +57,7 @@ Copia la carpeta completa extracted/title/<super-hash>/ a tu SD/USB
   4. Selecciona el juego e instala
 ```
 
-# Ejecutar programas de Wii
+# 2. Ejecutar programas de Wii
 
 0. En la SD de la WII U:
  - -> En `SD:/wiiu/environments/aroma/modules/setup/` meter [01_sigpatches.rpx](https://github.com/marco-calautti/SigpatchesModuleWiiU/releases/download/1.2/01_sigpatches.rpx) del proyecto https://github.com/marco-calautti/SigpatchesModuleWiiU/releases
@@ -77,3 +77,8 @@ try the [plugin Sigpatches](https://github.com/V10lator/SigPlugin/releases)
 4. Ejecutar WUP Installer GX2
 
 5. Disfrutar
+
+
+---
+
+There is actually an easy to use Aroma plugin for Wii U called EVwii which fixes the scaling issue Jon mentioned. So you can play on the Wii U with the crisp pixels as well as the 1080p/HDMI support if your Wii U is modded. I can’t personally see any imperfections in the image myself with the mod.
