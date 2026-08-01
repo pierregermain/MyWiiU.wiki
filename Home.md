@@ -33,7 +33,7 @@ echo -n "Z851D78AB8F0A6FE1E93CFCEAF99Z179" | xxd -r -p > common.key
 
 Get 16 bytes (not 32 bytes) `game.key`
 
-En tu PC:
+En tu computadora (linux):
 
 ```
 java -jar JWUDTool.jar -in game.wux -decompress
@@ -42,7 +42,7 @@ java -jar JWUDTool.jar -in game.wux -decompress
 ### Generar carpetas:
 
 
-En tu PC:
+En tu computadora (linux):
 
 ```
 java -jar JWUDTool.jar -in game.wud -out extracted -extract all
