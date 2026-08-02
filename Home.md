@@ -9,7 +9,9 @@ https://hb-app.store/wiiu
 
 https://github.com/fortheusers/hb-appstore/releases/
 
---> Install [WUP Installer GX2](https://hb-app.store/wiiu/wup_installer_gx2_wuhb)
+Steps:
+1. Install the appstore
+2. With the appstore install install [WUP Installer GX2](https://hb-app.store/wiiu/wup_installer_gx2_wuhb)
 
 # 1. Creating WUP from WUX
 
