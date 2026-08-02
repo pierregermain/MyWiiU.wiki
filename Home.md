@@ -64,7 +64,6 @@ Copia la carpeta completa extracted/title/<super-hash>/ a tu SD/USB
 
 0. En la SD de la WII U:
  - -> En `SD:/wiiu/environments/aroma/modules/setup/` meter [01_sigpatches.rpx](https://github.com/marco-calautti/SigpatchesModuleWiiU/releases/download/1.2/01_sigpatches.rpx) del proyecto https://github.com/marco-calautti/SigpatchesModuleWiiU/releases
- - -> Opcional: Bajarse la App `Reboot` del Homebrew Appstore.
 1. Copiar a windows el wbfs
 2. Con https://github.com/piratesephiroth/TeconmoonWiiVCInjector en windows convertir el wbfs a algo que entienda la Wii U
 - -> Para common key usa el que ya tienes
