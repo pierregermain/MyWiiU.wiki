@@ -4,7 +4,7 @@ Welcome to the MyWiiU wiki!
 
 https://wiiu.hacks.guide/
 
-# Optional: Install Homebrew Appstore
+# Install Homebrew Appstore
 https://hb-app.store/wiiu
 
 https://github.com/fortheusers/hb-appstore/releases/
