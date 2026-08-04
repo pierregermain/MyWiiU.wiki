@@ -90,7 +90,7 @@ There is actually an easy to use Aroma plugin for Wii U called EVwii which fixes
 
 1. Install Tiramisu
 https://wiiu.hacks.guide/aroma/finalizing-setup.html#booting-tiramisu-optional
-
+(Install all files that are missing)
 2. With the App Store install Retroarch
 3. Download from the UI some sample games
 3. In Retroarch: Enable Core needed. 
