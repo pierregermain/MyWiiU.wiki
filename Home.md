@@ -98,6 +98,13 @@ https://wiiu.hacks.guide/aroma/finalizing-setup.html#booting-tiramisu-optional
 5. Test the sample games
 6. roms can go inside SD:/roms/platform/game.extension 
 
+# 5. Use pretendo
+
+```
+Update Aroma: Open the Aroma Updater icon on the Wii U Menu, press A to check for updates, then press R to go to Page 2. 
+Install Inkay: Use the D-Pad to highlight Inkay, press A to select it, then press + to begin installation and A to confirm.  Restart your console when prompted.
+```
+
 # Advanced: Use partitions
 
 https://gbatemp.net/threads/usb-partition-use-partitioned-usb-hdds-with-the-wii-u.656209/
