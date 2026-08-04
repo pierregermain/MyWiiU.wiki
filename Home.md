@@ -86,7 +86,7 @@ try the [plugin Sigpatches](https://github.com/V10lator/SigPlugin/releases)
 There is actually an easy to use Aroma plugin for Wii U called EVwii which fixes the scaling issue Jon mentioned. So you can play on the Wii U with the crisp pixels as well as the 1080p/HDMI support if your Wii U is modded. I can’t personally see any imperfections in the image myself with the mod. https://hb-app.store/wiiu/evWii
 
 
-# Install Retroarch
+# 4. Install Retroarch
 
 1. Install Tiramisu
 https://wiiu.hacks.guide/aroma/finalizing-setup.html#booting-tiramisu-optional
