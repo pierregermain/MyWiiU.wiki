@@ -106,12 +106,12 @@ Update Aroma: Open the Aroma Updater icon on the Wii U Menu, press A to check fo
 Install Inkay: Use the D-Pad to highlight Inkay, press A to select it, then press + to begin installation and A to confirm.  Restart your console when prompted.
 ```
 
-# Advanced: 
+# Advanced / Misc
 
-## 1. Use partitions
+## Use partitions
 
 https://gbatemp.net/threads/usb-partition-use-partitioned-usb-hdds-with-the-wii-u.656209/
 
-## Pixels  
+## No Scaling Pixels  
 
 There is actually an easy to use Aroma plugin for Wii U called EVwii which fixes the scaling issue Jon mentioned. So you can play on the Wii U with the crisp pixels as well as the 1080p/HDMI support if your Wii U is modded. I can’t personally see any imperfections in the image myself with the mod. https://hb-app.store/wiiu/evWii
