@@ -83,7 +83,10 @@ try the [plugin Sigpatches](https://github.com/V10lator/SigPlugin/releases)
 
 # 3. Ejecutar programas de GC
 
-Idem Wii. Tomar formato nkit.iso.
+Casi idem Wii. 
+1. Tomar formato nkit.iso.
+2. Usar Tecnomoon. Ademas Click Nintendont SD Card Menu > download latest Nintendont > Generate Config File. 
+
 
 ---
 
