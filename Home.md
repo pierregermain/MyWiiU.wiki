@@ -135,3 +135,7 @@ https://gbatemp.net/threads/usb-partition-use-partitioned-usb-hdds-with-the-wii-
 ## No Scaling Pixels  
 
 There is actually an easy to use Aroma plugin for Wii U called EVwii which fixes the scaling issue Jon mentioned. So you can play on the Wii U with the crisp pixels as well as the 1080p/HDMI support if your Wii U is modded. I can’t personally see any imperfections in the image myself with the mod. https://hb-app.store/wiiu/evWii
+
+# Hidden Settings
+
+https://neogaf.com/threads/guys-please-take-two-minutes-to-disable-sleep-spindown-on-your-wii-us-external-hdd.1029967/
