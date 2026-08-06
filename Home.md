@@ -130,6 +130,8 @@ Some notes:
 
 ## Use partitions
 
+**DON'T USE PARTITIONS**
+
 https://gbatemp.net/threads/usb-partition-use-partitioned-usb-hdds-with-the-wii-u.656209/
 
 ## No Scaling Pixels  
