@@ -117,6 +117,9 @@ https://wii.hacks.guide/priiloader
 
 # 8. Loading Wii Games from vWii
 
+First
+https://wii.hacks.guide/cios?tab=vwii-(wii-u)
+
 Use USB Loader GX. Game in SD CARD.
 
 https://wii.hacks.guide/wii-loaders
