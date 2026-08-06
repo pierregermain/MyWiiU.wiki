@@ -106,6 +106,17 @@ Update Aroma: Open the Aroma Updater icon on the Wii U Menu, press A to check fo
 Install Inkay: Use the D-Pad to highlight Inkay, press A to select it, then press + to begin installation and A to confirm.  Restart your console when prompted.
 ```
 
+# 6. Installing Wii Homebrews 
+
+Follow:
+https://wii.hacks.guide/vwii-homebrew-channel
+
+# 7. Install Priiloader
+
+https://wii.hacks.guide/priiloader
+
+
+
 # Advanced / Misc
 
 ## Use partitions
