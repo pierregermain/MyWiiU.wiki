@@ -60,7 +60,7 @@ Copia la carpeta completa extracted/title/<super-hash>/ a tu SD/USB
   4. Selecciona el juego e instala
 ```
 
-# 2. Ejecutar programas de Wii
+# 2. Ejecutar programas de Wii desde Wii U
 
 0. En la SD de la WII U:
  - -> En `SD:/wiiu/environments/aroma/modules/setup/` meter [01_sigpatches.rpx](https://github.com/marco-calautti/SigpatchesModuleWiiU/releases/download/1.2/01_sigpatches.rpx) del proyecto https://github.com/marco-calautti/SigpatchesModuleWiiU/releases
@@ -81,13 +81,13 @@ try the [plugin Sigpatches](https://github.com/V10lator/SigPlugin/releases)
 5. Disfrutar
 
 
-# 3. Ejecutar programas de GC
+# 3. Ejecutar programas de GC desde Wii U
 
 Casi idem Wii. 
 1. Tomar formato nkit.iso.
 2. Usar Tecnomoon. Ademas Click Nintendont SD Card Menu > download latest Nintendont > Generate Config File. 
 
-# 4. Install Retroarch
+# 4. Install Retroarch y usarlo desde vWii
 
 1. Install Tiramisu
 https://wiiu.hacks.guide/aroma/finalizing-setup.html#booting-tiramisu-optional
@@ -115,7 +115,11 @@ https://wii.hacks.guide/vwii-homebrew-channel
 
 https://wii.hacks.guide/priiloader
 
+# 8. Loading Wii Games from vWii
 
+Use USB Loader GX. Game in SD CARD.
+
+https://wii.hacks.guide/wii-loaders
 
 # Advanced / Misc
 
