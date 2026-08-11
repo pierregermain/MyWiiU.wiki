@@ -87,6 +87,8 @@ Casi idem Wii.
 1. Tomar formato nkit.iso.
 2. Usar Tecnomoon. Ademas Click Nintendont SD Card Menu > download latest Nintendont > Generate Config File. 
 
+Mandos por USB. 
+
 # 4. Install Retroarch y usarlo desde vWii
 
 1. Install Tiramisu
