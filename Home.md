@@ -103,7 +103,7 @@ https://wiiu.hacks.guide/aroma/finalizing-setup.html#booting-tiramisu-optional
 
 ## Howto use contollers
 
-Use Bloopair but install it in tiramisu so inside wiiu/environments/tiramisu/modules/setup/ you would put the 30_bloopair.rpx
+Use Bloopair : Install from Hombebrew / App Store.
 
 # 5. Use pretendo
 
