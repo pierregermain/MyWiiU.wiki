@@ -101,6 +101,10 @@ https://wiiu.hacks.guide/aroma/finalizing-setup.html#booting-tiramisu-optional
 5. Test the sample games
 6. roms can go inside SD:/roms/platform/game.extension 
 
+## Howto use contollers
+
+Use Bloopair but install it in tiramisu so inside wiiu/environments/tiramisu/modules/setup/ you would put the 30_bloopair.rpx
+
 # 5. Use pretendo
 
 ```
