@@ -101,9 +101,16 @@ https://wiiu.hacks.guide/aroma/finalizing-setup.html#booting-tiramisu-optional
 5. Test the sample games
 6. roms can go inside SD:/roms/platform/game.extension 
 
-## Howto use contollers
+## Howto use contollers in retroarch
 
 Use Bloopair : Install from Hombebrew / App Store.
+
+## Scumm vm in retroarch
+
+1. bajarse el core
+2. luego Online Updater → Core System Files: Bajarse ScummVM.zip
+
+
 
 # 5. Use pretendo
 
