@@ -109,6 +109,7 @@ Use Bloopair : Install from Hombebrew / App Store.
 
 1. bajarse el core
 2. luego Online Updater → Core System Files: Bajarse ScummVM.zip
+3. https://docs.libretro.com/library/scummvm/
 
 
 
