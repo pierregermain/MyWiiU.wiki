@@ -112,6 +112,8 @@ Use Bloopair : Install from Hombebrew / App Store.
 
 ## Scumm vm in retroarch
 
+NO RECOMIENDO SCUMM EN WII U. MEJOR usar el Ordenador.
+
 1. bajarse el core
 2. luego Online Updater → Core System Files: Bajarse ScummVM.zip
 3. https://docs.libretro.com/library/scummvm/
