@@ -95,9 +95,7 @@ Mandos por USB.
 https://wiiu.hacks.guide/aroma/finalizing-setup.html#booting-tiramisu-optional
 (Install all files that are missing)
 2. Open Homebrew: With the App Store install Retroarch
-3. BACKUP!
-3. Open Retroarch
-4. Close Retroarch
+3. Open Retroarch. Should work. Close Retroarch. BACKUP SD card.
 5. Open Retroarch: Download from the UI some sample games
 3. In Retroarch: Enable Core needed. 
 4. In Retroarch: From Settings: Update Database, Assets and other settings.
