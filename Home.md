@@ -96,6 +96,18 @@ https://wiiu.hacks.guide/aroma/finalizing-setup.html#booting-tiramisu-optional
 (Install all files that are missing)
 2. Open Homebrew: With the App Store install Retroarch
 3. Open Retroarch. Should work. Close Retroarch. BACKUP SD card.
+
+3.1. Settings > Scale Factor > 1.33
+3.2. Settings > Core > Update Settings > Backup Cores when updating
+3.3. Backup Core > (El core que vayas a usar e.g. Nestopia)
+3.4. Load Core: e.g. Nestopia
+3.5. Scan the nes directorio
+3.6. Run nes game e.g. Zelda
+
+TODO: Import saves
+
+---- OLD INFO: -----
+
 5. Open Retroarch: Download from the UI some sample games
 3. In Retroarch: Enable Core needed. 
 4. In Retroarch: From Settings: Update Database, Assets and other settings.
