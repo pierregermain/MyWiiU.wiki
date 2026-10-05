@@ -98,6 +98,8 @@ https://wiiu.hacks.guide/aroma/finalizing-setup.html#booting-tiramisu-optional
 3. Open Retroarch. Should work. Close Retroarch. BACKUP SD card.
 
  - 3.1. Settings > Scale Factor > 1.33
+ - 3.2. Settings > Input > Menu Controls > Menu Swap OK and Cancel Buttons: OFF
+ - 3.2. Settings > Input > Hotkeys > Slow-Motion (Toggle)
  - 3.2. Settings > Core > Update Settings > Backup Cores when updating
  - 3.3. Backup Core > (El core que vayas a usar e.g. Nestopia)
  - 3.4. Load Core: e.g. Nestopia
